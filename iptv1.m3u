@@ -774,7 +774,14 @@ https://stream.zeno.fm/nxfshdayjrdvv
 https://stream-156.zeno.fm/dbstwo3dvhhtv
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R7.png" group-title="FM Radio",FnF.FM Bangla
-http://eu6.fastcast4u.com:5099/;stream
+#http://eu6.fastcast4u.com:5099/;stream
+http://178.32.146.186:5099/stream
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R7.png" group-title="FM Radio",FnF.FM Hindi
+http://192.99.8.192:5032/stream
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R7.png" group-title="FM Radio",FnF.FM English
+http://178.33.135.245:4250/stream
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/AkashDigital.png" group-title="FM Radio",Relaks Radio Bangla
 https://s3.voscast.com:9893/live
