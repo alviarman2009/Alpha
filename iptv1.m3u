@@ -705,7 +705,7 @@ https://s3.myradiostream.com:14498/listen.mp3?nocache=1767616882
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/924.png" group-title="FM Radio",92.4 Radio Shadhin
 http://stream-157.zeno.fm/umq9q5uuva5tv?zs=RZTxFKUnRZeT5gVmKwDoCA
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/927.png" group-title="FM Radio",92.7 Big FM
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/927.png" group-title="FM Radio",92.7 BIG FM
 https://stream-152.zeno.fm/dbstwo3dvhhtv
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/928.png" group-title="FM Radio",92.8 Radio Bhumi
@@ -758,7 +758,7 @@ http://as1.digitalsynapsebd.com:8456/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1048.png" group-title="FM Radio",104.8 Ishq FM
 https://2.mystreaming.net/uber/bollywoodlove/icecast.audio
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1062.png" group-title="FM Radio",106.2 Big FM
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1062.png" group-title="FM Radio",106.2 BIG UAE
 https://funasia.streamguys1.com/live4
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1458.png" group-title="FM Radio",1458 Lyca Radio
@@ -781,9 +781,6 @@ https://antares.dribbcast.com/proxy/radiobolly/stream.mp3
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R4.png" group-title="FM Radio",Rajshahi FM
 https://stream.zeno.fm/nxfshdayjrdvv
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/AkashDigital.png" group-title="FM Radio" ,BIG FM
-https://stream-156.zeno.fm/dbstwo3dvhhtv
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R7.png" group-title="FM Radio",FnF.FM Bangla
 #http://eu6.fastcast4u.com:5099/;stream
