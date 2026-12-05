@@ -678,23 +678,17 @@ https://videostream.jpbgdigital.com/NOWTV.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/880.png" group-title="FM Radio",88.0 Radio Foorti
 https://radiofoorti.fm/api/stream
 
-#EXTINF:-1 tvg-logo="" group-title="FM Radio",88.4 Radio Aamar
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/888.png" group-title="FM Radio",88.8 Traffic FM
 http://as1.digitalsynapsebd.com:8263/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/888.png" group-title="FM Radio",88.8 Chattogram
-http://as3.digitalsynapsebd.com:9236/
-
-#EXTINF:-1 tvg-logo="" group-title="FM Radio",89.2 Abc Radio 
+http://as3.digitalsynapsebd.com:9236/ 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/896.png" group-title="FM Radio",89.6 Radio Today
 http://stream-144.zeno.fm/8wv4d8g4344tv?zs=OM6q0RfuRDi1X6Tty62qhA
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/904.png" group-title="FM Radio",90.4 Dhaka FM
 http://118.179.219.244:8000/;
-
-#EXTINF:-1 tvg-logo="" group-title="FM Radio",90.8 Asian Radio
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/912.png" group-title="FM Radio",91.2 Radio Dhoni
 https://stream.zeno.fm/2yihdjutno9tv
@@ -714,28 +708,17 @@ https://stream.zeno.fm/be5bqmk1k18uv
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/936.png" group-title="FM Radio",93.6 Radio Din Raat
 https://mtv.sunplex.live/Radio-dinraat/index.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="FM Radio",94.0 Radio Dhol
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/944.png" group-title="FM Radio",94.4 Jago FM
 http://139.59.86.99:12496/stream/1/
-
-#EXTINF:-1 tvg-logo="" group-title="FM Radio",94.8 Radio Capital
-
-#EXTINF:-1 tvg-logo="" group-title="FM Radio",95.2 Bangla Radio
-
-#EXTINF:-1 tvg-logo="" group-title="FM Radio",95.6 Radio Edge
-
-#EXTINF:-1 tvg-logo="" group-title="FM Radio",96.0 City FM
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/964.png" group-title="FM Radio",96.4 Spice FM
 https://stream.spicefmbd.com/stream.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="FM Radio",96.8 Radio Prime
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/969.png" group-title="FM Radio",96.9 Radio Wow
 https://stream-41.zeno.fm/d22wrdbst5quv
 
-#EXTINF:-1 tvg-logo="" group-title="FM Radio",97.2 Times Radio
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/973.png" group-title="FM Radio",97.3 Kadak FM
+https://admn-radio-cdn-lb.starzplayarabia.com/out/v1/admn_radio_enc/kadak/kadak_hls_nd/index_kadakfm_audio_enc_ara.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/984.png" group-title="FM Radio",98.4 Radio Ekattor
 https://vega.streamerr.co:8280/stream
@@ -764,7 +747,7 @@ https://funasia.streamguys1.com/live4
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1458.png" group-title="FM Radio",1458 Lyca Radio
 https://listen-lycaradio.sharp-stream.com/1458.mp3
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1458.png" group-title="FM Radio",1377 Lyca Islamic
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1377.png" group-title="FM Radio",1377 Lyca Islamic
 https://listen-lycaradio.sharp-stream.com/802_asian_sound_radio_192_mp3
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R1.png" group-title="FM Radio",Radio GoonGoon
@@ -773,7 +756,7 @@ https://audio.streamcast.xyz/radio/8000/radio.mp3
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R2.png" group-title="FM Radio",Radio BanglaNet
 https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3563475_SC
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/AkashDigital.png" group-title="FM Radio",Office Radio
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/OfficeRadio.webp" group-title="FM Radio",Office Radio
 https://a2.asurahosting.com:8160/radio.mp3
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R8.png" group-title="FM Radio",radioBolly FM
