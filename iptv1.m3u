@@ -705,6 +705,9 @@ https://s3.myradiostream.com:14498/listen.mp3?nocache=1767616882
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/924.png" group-title="FM Radio",92.4 Radio Shadhin
 http://stream-157.zeno.fm/umq9q5uuva5tv?zs=RZTxFKUnRZeT5gVmKwDoCA
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/927.png" group-title="FM Radio",92.7 Big FM
+https://stream-152.zeno.fm/dbstwo3dvhhtv
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/928.png" group-title="FM Radio",92.8 Radio Bhumi
 https://stream.zeno.fm/be5bqmk1k18uv
 
@@ -754,6 +757,15 @@ http://as1.digitalsynapsebd.com:8456/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1048.png" group-title="FM Radio",104.8 Ishq FM
 https://2.mystreaming.net/uber/bollywoodlove/icecast.audio
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1062.png" group-title="FM Radio",106.2 Big FM
+https://funasia.streamguys1.com/live4
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1458.png" group-title="FM Radio",1458 Lyca Radio
+https://listen-lycaradio.sharp-stream.com/1458.mp3
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1458.png" group-title="FM Radio",1377 Lyca Islamic
+https://listen-lycaradio.sharp-stream.com/802_asian_sound_radio_192_mp3
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R1.png" group-title="FM Radio",Radio GoonGoon
 https://audio.streamcast.xyz/radio/8000/radio.mp3
