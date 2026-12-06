@@ -747,9 +747,8 @@ https://funasia.streamguys1.com/live4
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1458.png" group-title="FM Radio",1458 Lyca Radio
 https://listen-lycaradio.sharp-stream.com/1458.mp3
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1377.png" group-title="FM Radio",1377 Lyca Radio DAB
-#https://listen-lycaradio.sharp-stream.com/802_asian_sound_radio_192_mp3
-https://listen-lycaradio.sharp-stream.com/831_lyca_radio_leicester_192_mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1377.png" group-title="FM Radio",1377 Lyca Radio
+https://listen-lycaradio.sharp-stream.com/802_asian_sound_radio_192_mp3
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R1.png" group-title="FM Radio",Radio GoonGoon
 https://audio.streamcast.xyz/radio/8000/radio.mp3
