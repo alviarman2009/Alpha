@@ -750,8 +750,26 @@ https://listen-lycaradio.sharp-stream.com/1458.mp3
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R1.png" group-title="FM Radio",Radio GoonGoon
 https://audio.streamcast.xyz/radio/8000/radio.mp3
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R2.png" group-title="FM Radio",Radio BanglaNet
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/RadioUllash.png" group-title="FM Radio",Radio Ullash
+https://stream.zeno.fm/gpgkgp9mp18uv.mp3
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/RadioBushra.png" group-title="FM Radio",Radio Bushra 
+https://stream.zeno.fm/mzuka1fdxzzuv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/RadioTheater.png" group-title="FM Radio",Radio Theater
+https://stream.zeno.fm/hrawdb5yx8ovv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/RadioJKKNIU.png" group-title="FM Radio",Radio JKKNIU
+https://stream.zeno.fm/risgdzpf1cxtv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R2.png" group-title="FM Radio",Radio Banglanet
 https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3563475_SC
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/HemelMusic.png" group-title="FM Radio",Hemel Music
+https://stream.zeno.fm/s4f64yu82c9uv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/RootsAir.png" group-title="FM Radio",Roots Air
+http://live64.zeilsteen.com:7054/;
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/OfficeRadio.webp" group-title="FM Radio",Office Radio
 https://a2.asurahosting.com:8160/radio.mp3
