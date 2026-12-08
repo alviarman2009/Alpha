@@ -762,20 +762,17 @@ https://stream.zeno.fm/hrawdb5yx8ovv
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/RadioJKKNIU.png" group-title="FM Radio",Radio JKKNIU
 https://stream.zeno.fm/risgdzpf1cxtv
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R2.png" group-title="FM Radio",Radio Banglanet
-https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3563475_SC
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/HemelMusic.png" group-title="FM Radio",Hemel Music
 https://stream.zeno.fm/s4f64yu82c9uv
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/RootsAir.png" group-title="FM Radio",Roots Air
 http://live64.zeilsteen.com:7054/;
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/AkashDigital.png" group-title="FM Radio",Relaks Radio
+https://s3.voscast.com:9893/live
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/OfficeRadio.webp" group-title="FM Radio",Office Radio
 https://a2.asurahosting.com:8160/radio.mp3
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R8.png" group-title="FM Radio",radioBolly FM
-https://antares.dribbcast.com/proxy/radiobolly/stream.mp3
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R4.png" group-title="FM Radio",Rajshahi FM
 https://stream.zeno.fm/nxfshdayjrdvv
@@ -790,14 +787,17 @@ http://192.99.8.192:5032/stream
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R7.png" group-title="FM Radio",FnF.FM English
 http://178.33.135.245:4250/stream
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/AkashDigital.png" group-title="FM Radio",Relaks Radio Bangla
-https://s3.voscast.com:9893/live
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R3.png" group-title="FM Radio",Betar Torongo
 https://stream-151.zeno.fm/v7tnp975wqzuv
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R6.png" group-title="FM Radio",Uttorbango Betar
 https://stream.zeno.fm/vdrtn8ffgrruv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R2.png" group-title="FM Radio",Radio Bangla Net
+https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3563475_SC
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R8.png" group-title="FM Radio",Radio Bolly FM
+https://antares.dribbcast.com/proxy/radiobolly/stream.mp3
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/R10.png" group-title="FM Radio",Radio Retro Bollywood
 https://stream-140.zeno.fm/g372rxef798uv?zs=zMsr18fRTH-5eFy8qKIW-g
