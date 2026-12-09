@@ -705,6 +705,9 @@ https://stream-152.zeno.fm/dbstwo3dvhhtv
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/928.png" group-title="FM Radio",92.8 Radio Bhumi
 https://stream.zeno.fm/be5bqmk1k18uv
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/935.png" group-title="FM Radio",93.5 Red FM
+https://stream-175.surfernetwork.com/9phrkb1e3v8uv
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/936.png" group-title="FM Radio",93.6 Radio Din Raat
 https://mtv.sunplex.live/Radio-dinraat/index.m3u8
 
@@ -713,6 +716,9 @@ http://139.59.86.99:12496/stream/1/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/964.png" group-title="FM Radio",96.4 Spice FM
 https://stream.spicefmbd.com/stream.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/KissFM.png" group-title="FM Radio",96.9 Kiss FM
+https://srv01.onlineradio.voaplus.com/kissfm
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/969.png" group-title="FM Radio",96.9 Radio Wow
 https://stream-41.zeno.fm/d22wrdbst5quv
@@ -744,6 +750,12 @@ https://2.mystreaming.net/uber/bollywoodlove/icecast.audio
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1062.png" group-title="FM Radio",106.2 BIG UAE
 https://funasia.streamguys1.com/live4
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1070.png" group-title="FM Radio",107.0 Spice FM
+https://stream.zeno.fm/7h2gbp077f8uv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1074.png" group-title="FM Radio",107.4 Mera FM
+https://samaakhi107-itelservices.radioca.st/stream
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1458.png" group-title="FM Radio",1458 Lyca Radio
 https://listen-lycaradio.sharp-stream.com/1458.mp3
 
@@ -767,6 +779,9 @@ https://stream.zeno.fm/s4f64yu82c9uv
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/RootsAir.png" group-title="FM Radio",Roots Air
 http://live64.zeilsteen.com:7054/;
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/BBCRadio.png" group-title="FM Radio",BBC Radio
+https://stream.live.vc.bbcmedia.co.uk/bbc_world_service
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/AkashDigital.png" group-title="FM Radio",Relaks Radio
 https://s3.voscast.com:9893/live
