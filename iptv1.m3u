@@ -656,10 +656,6 @@ https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/DiscoverPakistan.png" group-title="International*",Discover Pakistan
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1023.png" group-title="International*",102.3 Now! Radio
-https://videostream.jpbgdigital.com/NOWTV.m3u8
-
-
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/880.png" group-title="FM Radio",88.0 Radio Foorti
 https://radiofoorti.fm/api/stream
@@ -675,6 +671,9 @@ http://stream-144.zeno.fm/8wv4d8g4344tv?zs=OM6q0RfuRDi1X6Tty62qhA
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/904.png" group-title="FM Radio",90.4 Dhaka FM
 http://118.179.219.244:8000/;
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/910.png" group-title="FM Radio",91.0 Radio 1
+https://cc.vmakerhost.com/proxy/karachi?mp=/stream
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/912.png" group-title="FM Radio",91.2 Radio Dhoni
 https://stream.zeno.fm/2yihdjutno9tv
@@ -739,7 +738,7 @@ https://2.mystreaming.net/uber/bollywoodlove/icecast.audio
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1062.png" group-title="FM Radio",106.2 BIG UAE
 https://funasia.streamguys1.com/live4
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1070.jpg" group-title="FM Radio",107.0 Spice UK
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1070.png" group-title="FM Radio",107.0 Spice FM
 https://stream.zeno.fm/7h2gbp077f8uv
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1074.png" group-title="FM Radio",107.4 Mera FM
@@ -769,10 +768,10 @@ https://stream.zeno.fm/s4f64yu82c9uv
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/RootsAir.png" group-title="FM Radio",Roots Air
 http://live64.zeilsteen.com:7054/;
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/BBCRadio.jpg" group-title="FM Radio",BBC World Service
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/BBCRadio.png" group-title="FM Radio",BBC World Service
 https://stream.live.vc.bbcmedia.co.uk/bbc_world_service
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/.png" group-title="FM Radio",Relaks Radio
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/RelaksRadio.png" group-title="FM Radio",Relaks Radio
 https://s3.voscast.com:9893/live
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/OfficeRadio.webp" group-title="FM Radio",Office Radio
