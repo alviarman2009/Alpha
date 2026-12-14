@@ -617,6 +617,9 @@ https://vega.streamerr.co:8280/stream
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/988.png" group-title="FM Radio",98.8 Radio Mahananda
 https://centova47.instainternet.com/proxy/bspmorui?mp=/stream
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/990.png" group-title="FM Radio",99.0 Power FM ISB
+https://isb.power99.live/stream
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/992.png" group-title="FM Radio",99.2 Radio Padma
 https://radiopadmabd.radioca.st/stream/1/
 
@@ -632,11 +635,17 @@ http://as1.digitalsynapsebd.com:8456/
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1048.png" group-title="FM Radio",104.8 Ishq FM
 https://2.mystreaming.net/uber/bollywoodlove/icecast.audio
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1050.png" group-title="FM Radio",105.0 Hot FM
+https://cc.vmakerhost.com/proxy/sc_khi1?mp=/stream
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1062.png" group-title="FM Radio",106.2 BIG UAE
 https://funasia.streamguys1.com/live4
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1070.png" group-title="FM Radio",107.0 Spice FM
 https://stream.zeno.fm/7h2gbp077f8uv
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1070v2.png" group-title="FM Radio",107.0 Apna Karachi
+https://red-sound-c124.thepartnerswork2.workers.dev/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/1074.png" group-title="FM Radio",107.4 Mera FM
 https://samaakhi107-itelservices.radioca.st/stream
