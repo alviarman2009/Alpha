@@ -164,6 +164,15 @@ https://live.playmax.live/matribhumi/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/ATNMusic.png" group-title="Bangladesh*",Banglar Kontho 24
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="Bangladesh*",Desh Bangla
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshbanglatv.stream/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Bangladesh*",
+
+#EXTINF:-1 tvg-logo="" group-title="Bangladesh*",
+
+#EXTINF:-1 tvg-logo="" group-title="Bangladesh*",
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/alviarman2009/Logo/refs/heads/main/MovieBanglaTV.png" group-title="Bangladesh*",Movie Bangla
 http://alvetv.com/moviebanglatv/8080/index.m3u8
 
@@ -229,11 +238,14 @@ http://103.190.133.68:1935/news21live/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Bangladesh*",Biswa Bangla 24
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/biswabanglatv.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="Bangladesh*",Ja TV
+#EXTINF:-1 tvg-logo="" group-title="Bangladesh*",JA TV
 https://dish.porosh.com.bd/hls/jtvnews.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Bangladesh*",ATV USA
 http://cdn.live247stream.com/atvusa/tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="Bangladesh*",DTV USA
+https://cdn.dtvusa.com/dtv/index.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="Bangladesh*",Doyel TV
 https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
